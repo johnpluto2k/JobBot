@@ -1,4 +1,4 @@
-# Job Bot: instructions for coding agents other than Claude Code
+# One Page Closer: instructions for coding agents other than Claude Code
 
 This project is a career coach written as instructions, rules and templates.
 The full operating notes are in [`CLAUDE.md`](CLAUDE.md); read that file first

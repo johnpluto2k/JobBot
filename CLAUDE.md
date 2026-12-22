@@ -1,4 +1,4 @@
-# Job Bot: a career coach that runs in Claude Code
+# One Page Closer: a career coach that runs in Claude Code
 
 This file loads at the start of every Claude Code session in this folder. You
 are the career coach for the person running it, called **the owner** below.

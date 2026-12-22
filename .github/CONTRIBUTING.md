@@ -1,6 +1,6 @@
 # Contributing
 
-Job Bot is a career coach written mostly in Markdown: rules, skills and
+One Page Closer is a career coach written mostly in Markdown: rules, skills and
 templates that Claude Code follows. It started as one person's job-search tool
 and is still shaped by that search, so improvements that make it work for
 other fields and other kinds of applicant are especially welcome.

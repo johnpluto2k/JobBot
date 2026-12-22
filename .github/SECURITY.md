@@ -1,6 +1,6 @@
 # Security and privacy
 
-Job Bot has no server and no database. It is a set of instructions that Claude
+One Page Closer has no server and no database. It is a set of instructions that Claude
 Code follows on your computer, plus one Python script that reads a PDF.
 
 ## Where your data is

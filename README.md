@@ -1,4 +1,4 @@
-# Job Bot
+# One Page Closer
 
 A career coach that runs in [Claude Code](https://claude.com/claude-code). You
 give it everything you've ever written about yourself. It builds a master
